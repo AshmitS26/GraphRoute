@@ -1,0 +1,6 @@
+﻿.engine/
+__pycache__/
+cache/
+*.tmp
+.venv/
+/graph.json
